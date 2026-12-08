@@ -30,24 +30,11 @@ Software developer focused on building useful, reliable and user-centered digita
 
 **Backend & Mobile**
 
-\<p>
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python">
-\<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)" alt="FastAPI">
-\<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)" alt="Node.js">
-\<img src="[https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-02569B?style=flat-square\&logo=flutter\&logoColor=white)" alt="Flutter">
-\<img src="[https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-0175C2?style=flat-square\&logo=dart\&logoColor=white)" alt="Dart">
-\<img src="[https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=flat-square\&logo=php\&logoColor=white)" alt="PHP">
-\<img src="[https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square\&logo=laravel\&logoColor=white)" alt="Laravel">
-\</p>
+\<p> \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python"> \<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)" alt="FastAPI"> \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)" alt="Node.js"> \<img src="[https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-02569B?style=flat-square\&logo=flutter\&logoColor=white)" alt="Flutter"> \<img src="[https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-0175C2?style=flat-square\&logo=dart\&logoColor=white)" alt="Dart"> \<img src="[https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=flat-square\&logo=php\&logoColor=white)" alt="PHP"> \<img src="[https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square\&logo=laravel\&logoColor=white)" alt="Laravel"> \</p>
 
 **Database & Cloud**
 
-\<p>
-\<img src="[https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square\&logo=supabase\&logoColor=white)" alt="Supabase">
-\<img src="[https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square\&logo=firebase\&logoColor=black)" alt="Firebase">
-\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="MySQL">
-\<img src="[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)" alt="MongoDB">
-\</p>
+\<p> \<img src="[https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square\&logo=supabase\&logoColor=white)" alt="Supabase"> \<img src="[https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square\&logo=firebase\&logoColor=black)" alt="Firebase"> \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="MySQL"> \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)" alt="MongoDB"> \</p>
 
 **Tools & Workflow**
 
@@ -83,11 +70,7 @@ Software developer focused on building useful, reliable and user-centered digita
 
 ## \<img src="[https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/svgs/solid/code-commit.svg](https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/svgs/solid/code-commit.svg)" width="19" /> Contributions
 
-\<picture>
-&#x20; \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/MufungiziMerite/MufungiziMerite/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/MufungiziMerite/MufungiziMerite/output/github-contribution-grid-snake-dark.svg)">
-&#x20; \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/MufungiziMerite/MufungiziMerite/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/MufungiziMerite/MufungiziMerite/output/github-contribution-grid-snake.svg)">
-&#x20; \<img alt="GitHub contribution animation" src="[https://raw.githubusercontent.com/MufungiziMerite/MufungiziMerite/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/MufungiziMerite/MufungiziMerite/output/github-contribution-grid-snake.svg)" width="100%">
-\</picture>
+\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/MufungiziMerite/MufungiziMerite/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/MufungiziMerite/MufungiziMerite/output/github-contribution-grid-snake-dark.svg)">   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/MufungiziMerite/MufungiziMerite/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/MufungiziMerite/MufungiziMerite/output/github-contribution-grid-snake.svg)">   \<img alt="GitHub contribution animation" src="[https://raw.githubusercontent.com/MufungiziMerite/MufungiziMerite/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/MufungiziMerite/MufungiziMerite/output/github-contribution-grid-snake.svg)" width="100%"> \</picture>
 
 ## \<img src="[https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/svgs/solid/envelope.svg](https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/svgs/solid/envelope.svg)" width="19" /> Contact
 
