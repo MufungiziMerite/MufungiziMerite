@@ -135,11 +135,7 @@ I enjoy solving problems, exploring new technologies and turning ideas into prac
 
 <div align="center">
 
-![GitHub Statistics](https://github-stats-extended.vercel.app/api?username=MufungiziMerite&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&cache_seconds=86400)
-
 ![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=MufungiziMerite&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400)
-
-![GitHub Contribution Streak](https://streak-stats.demolab.com/?user=MufungiziMerite&theme=tokyonight&hide_border=true)
 
 </div>
 
@@ -150,10 +146,6 @@ I enjoy solving problems, exploring new technologies and turning ideas into prac
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/MufungiziMerite/MufungiziMerite/output/activity-graph.svg" width="100%" alt="GitHub activity graph">
-
-<br><br>
-
-<img src="https://raw.githubusercontent.com/MufungiziMerite/MufungiziMerite/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake">
 
 </div>
 
