@@ -135,25 +135,11 @@ I enjoy solving problems, exploring new technologies and turning ideas into prac
 
 <div align="center">
 
-<img
-  src="https://github-stats-extended.vercel.app/api?username=MufungiziMerite&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&cache_seconds=86400"
-  alt="GitHub Statistics"
-  width="49%"
->
+![GitHub Statistics](https://github-stats-extended.vercel.app/api?username=MufungiziMerite&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&cache_seconds=86400)
 
-<img
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=MufungiziMerite&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400"
-  alt="Most Used Languages"
-  width="49%"
->
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=MufungiziMerite&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400)
 
-<br><br>
-
-<img
-  src="https://streak-stats.demolab.com/?user=MufungiziMerite&theme=tokyonight&hide_border=true"
-  alt="GitHub Contribution Streak"
-  width="70%"
->
+![GitHub Contribution Streak](https://streak-stats.demolab.com/?user=MufungiziMerite&theme=tokyonight&hide_border=true)
 
 </div>
 
