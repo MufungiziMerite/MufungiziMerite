@@ -1,5 +1,5 @@
 
-name: Generate Contribution Snake
+name: Generate Profile Graphs
 
 on:
   schedule:
@@ -17,7 +17,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate Snake
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: MufungiziMerite
@@ -25,7 +28,15 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Publish Snake
+      - name: Generate activity graph
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: MufungiziMerite
+          options: theme=tokyo-night&area=true&hide_border=true&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=38BDF8&area_color=38BDF8
+          output_path: dist/activity-graph.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish generated graphs
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
