@@ -82,8 +82,8 @@ I enjoy solving problems, exploring new technologies and turning ideas into prac
         School management solution designed to simplify academic and administrative operations.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white">
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
       </p>
       <p align="center">
         <a href="https://github.com/ITSS-DRC-ORG/kongoschool_jmm">View repository</a>
@@ -95,8 +95,8 @@ I enjoy solving problems, exploring new technologies and turning ideas into prac
         A platform for sharing, discovering and downloading musical scores for choirs and musicians.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black">
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase">
       </p>
       <p align="center">
         <a href="https://github.com/MufungiziMerite">Explore projects</a>
@@ -110,8 +110,8 @@ I enjoy solving problems, exploring new technologies and turning ideas into prac
         Desktop stock management and point-of-sale application.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
       </p>
       <p align="center">
         <a href="https://github.com/MufungiziMerite">Explore projects</a>
@@ -135,13 +135,25 @@ I enjoy solving problems, exploring new technologies and turning ideas into prac
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=MufungiziMerite&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics">
+<img
+  src="https://github-stats-extended.vercel.app/api?username=MufungiziMerite&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&cache_seconds=86400"
+  alt="GitHub Statistics"
+  width="49%"
+>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MufungiziMerite&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+<img
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=MufungiziMerite&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400"
+  alt="Most Used Languages"
+  width="49%"
+>
 
-<br>
+<br><br>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=MufungiziMerite&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+<img
+  src="https://streak-stats.demolab.com/?user=MufungiziMerite&theme=tokyonight&hide_border=true"
+  alt="GitHub Contribution Streak"
+  width="70%"
+>
 
 </div>
 
@@ -185,6 +197,6 @@ I enjoy solving problems, exploring new technologies and turning ideas into prac
 
 **Building ideas into practical digital solutions.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0F2027,50:203A43,100:2C5364" width="100%" alt="Footer banner">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&fontFamily=Montserrat&color=0:0F2027,50:203A43,100:2C5364" width="100%" alt="Footer banner">
 
 </div>
