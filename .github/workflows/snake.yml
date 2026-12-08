@@ -25,20 +25,28 @@ jobs:
         with:
           github_user_name: MufungiziMerite
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            snake-dist/github-contribution-grid-snake.svg
+            snake-dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Generate activity graph
         uses: maurodesouza/github-readme-activity-graph-action@v1
         with:
           username: MufungiziMerite
           options: theme=tokyo-night&area=true&hide_border=true&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=38BDF8&area_color=38BDF8
-          output_path: dist/activity-graph.svg
+          output_path: activity-dist/activity-graph.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Publish generated graphs
+      - name: Prepare publication directory
+        run: |
+          mkdir -p publish
+          cp snake-dist/github-contribution-grid-snake.svg publish/
+          cp snake-dist/github-contribution-grid-snake-dark.svg publish/
+          cp activity-dist/activity-graph.svg publish/
+          chmod -R u+rwX publish
+
+      - name: Publish generated files
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
+          publish_dir: ./publish
           publish_branch: output
